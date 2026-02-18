@@ -1,0 +1,5 @@
+# Ignore virtual environments
+/VE/
+
+# Ignore environment files (e.g., .env)
+.env
